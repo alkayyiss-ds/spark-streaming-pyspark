@@ -1,0 +1,21 @@
+# PySpark
+__pycache__/
+*.py[cod]
+*.pyc
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Input/output data
+stream_input_directory/*.txt
+stream_input_directory/*.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
